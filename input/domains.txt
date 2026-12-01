@@ -1,0 +1,6 @@
+# Nama domain target untuk pencarian subdomain (subfinder) & subdomain aktif / live hosts (httpx) : 
+- kortisa.com
+- disneyplus.com 
+- wattpad.com 
+- android.com 
+- whatsapp.com
