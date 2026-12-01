@@ -33,25 +33,25 @@ Menampilkan nama domain target yang telah kita tuju dengan perintah cat dalam mo
 
 Menampilkan seluruh subdomain yang telah kita tulis di mousepad kali linux dengan perintah cat
 
-# live hosts / domain aktif
+# Live hosts / domain aktif
 
 ![](Images/cat-live-hosts.png)
 
 Menampilkan seluruh live hosts atau domain aktif pada terminal
 
-# recon automation
+# Recon automation
 
 ![](Images/script.png)
 
 Seluruh script yang tercantum secara singkat pada kali linux, (deskripsi ada pada direktori scripts)
 
-# progress log
+# Progress log
 
 ![](Images/cat-progress.png)
 
 Seluruh progress log disertai timestamp atau waktu start recon dan selesai recon
 
-# errors log
+# Errors log
 
 ![](Images/cat-errors.png)
 
